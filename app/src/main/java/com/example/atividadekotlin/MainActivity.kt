@@ -1,3 +1,5 @@
+package com.example.atividadekotlin
+
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -23,7 +25,6 @@ class MainActivity : ComponentActivity() {
             AtividadeKotlinTheme  {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
 
-                    LoginScreen(modifier = Modifier.padding(innerPadding))
                     val navController = rememberNavController()
 
                     NavHost(
