@@ -52,13 +52,15 @@ class MainActivity : ComponentActivity() {
                                 navController,
                                 it.arguments?.getString("cliente")
                             )
+                        }
 
                             composable(
                                 route = "perfil/{nome}/{idade}",
                                 arguments = listOf(
-                                    navArgument("nome") { type = NavType.StringType },
-                                    navArgument("idade") { type = NavType.IntType }
-                                )
+                                    navArgument("nome") {
+                                        type = NavType.StringType
+                                    },
+                                    navArgument("idade") { type = NavType.IntType })
                             ) {
                                 val nome: String? =
                                     it.arguments?.getString("nome", "Usuário Genérico")
@@ -76,4 +78,3 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
-}
